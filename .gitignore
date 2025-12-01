@@ -1,0 +1,12 @@
+﻿# Ignore environment/key files
+.env
+
+# Python virtual environment
+.venv/
+
+# Cache
+__pycache__/
+
+# Logs
+logs/
+*.log

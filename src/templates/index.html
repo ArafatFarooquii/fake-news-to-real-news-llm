@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fake News → Real News Transformer</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="wrap">
+    <header class="header">
+      <h1>Fake News → Real News Transformer</h1>
+      <p class="subtitle">Paste a claim or headline and get a concise, factual rewrite.</p>
+    </header>
+
+    <section class="input-card card">
+      <textarea id="fakeInput" placeholder="Paste fake news or headline here..." aria-label="Fake news input"></textarea>
+      <div class="controls">
+        <button id="transformBtn" class="btn primary" onclick="transformNews()">Transform</button>
+        <button id="clearBtn" class="btn ghost" onclick="clearInput()">Clear</button>
+      </div>
+    </section>
+
+    <section id="resultCard" class="result-card card hidden" aria-live="polite">
+      <div class="result-header">
+        <h2>Corrected Real News</h2>
+        <div class="actions">
+          <button id="copyBtn" class="btn small" onclick="copyResult()">Copy</button>
+          <button id="downloadBtn" class="btn small" onclick="downloadResult()">Download</button>
+        </div>
+      </div>
+
+      <div id="loader" class="loader hidden" aria-hidden="true"></div>
+
+      <div id="resultBody" class="result-body">
+        <p id="realNewsText" class="real-news">No result yet.</p>
+
+        <!-- Sources removed intentionally per request -->
+
+        <p class="confidence">Confidence: <span id="confidenceValue">N/A</span></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Built with Gemini • For demo & research use only</small>
+    </footer>
+  </main>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
